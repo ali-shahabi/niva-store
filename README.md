@@ -35,17 +35,13 @@ The free-shipping, 98%-satisfaction and installment claims from the first draft 
 
 `/category/pet` محصولات حیوانات خانگی · `/category/home` محصولات خانگی · `/category/office` محصولات اداری · `/category/gaming` محصولات گیمینگ · `/category/lighting` محصولات نورپردازی — 8 handmade wood & steel products each (40 total).
 
-## Images — known blocker
+## Images — partial stock replacement
 
 All photography is local in `public/products/`; the site makes zero external requests.
 
-**24 of the 40 product photos still show the wrong object** (e.g. `pet-stairs` shows a dog, `office-monitor-riser` shows a laptop). Two referenced files are visually corrupt. The user approved replacing them with AI-generated studio shots, but every image model available to this session is blocked:
+**7 of the 24 wrong product photos have been replaced with free-license stock images** (office bookshelf, monitor riser, lighting chandelier/sconce/LED, gaming wall shelf/headphone stand). Sources and licenses are in `IMAGE_CREDITS.md`; CC0 files need no attribution, Pexels files are free for commercial use.
 
-- `gemini-nano-banana-3` / `gpt-image-2.5-sunburst` → "not available in your country"
-- `seedream-5.5` / `grok-imagine-image-2.0` / `gemini-nano-banana-2.1` → OpenCode API balance is empty
-- `OPENAI_API_KEY` unset, no local image model installed
-
-The 24 prompts are prepared and the output paths are reserved (`public/products/ai-<product-id>.jpg`). To unblock: top up <https://opencode.ai/console> billing, use an unblocked region, or provide an image API key, then re-run the batch and wire the paths into `src/lib/data.ts`.
+**17 product photos still show a loose or wrong object.** Free-stock hosts (Unsplash, Pexels, Pixabay, Flickr) are DNS-sinkholed on this machine; Wikimedia Commons has no accurate modern wood-and-steel product shots for the remainder. AI generation was also blocked: Nano Banana/GPT Image are geo-blocked, and Seedream/Grok need a balance top-up. To finish: unblock image access and re-run the prepared batch, or supply an image API key / Pexels proxy, or render the remaining simple products in Blender.
 
 ## Run
 
