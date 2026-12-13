@@ -51,6 +51,12 @@ npm run build   # 58 prerendered routes (40 product + 5 category + 13 fixed)
 npm run start
 ```
 
+## GitHub Pages preview
+
+**https://ali-shahabi.github.io/niva-store/**
+
+`next.config.ts` switches to a static export + `/niva-store` base path when `GH_PAGES=1` is set. `.github/workflows/pages.yml` builds with `GH_PAGES=1 npm run build`, uploads `out/` and deploys on every push to `main`. `SmartImage` prefixes local image paths with `NEXT_PUBLIC_BASE_PATH`, so the site works from the project subpath; `.nojekyll` keeps `_next` assets.
+
 ## Verification
 
 ```bash
