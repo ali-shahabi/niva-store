@@ -1,26 +1,121 @@
 @import "tailwindcss";
 
+/* Article.com design tokens (extracted from their public CSS) */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --coral: #ff6458;
+  --coral-dark: #cc5046;
+  --coral-light: #ffe0de;
+  --grey-1: #2e2e2e;
+  --grey-dark: #626262;
+  --grey-2: #828282;
+  --grey-medium: #a7a7a7;
+  --grey-light: #c2c2c2;
+  --grey-ultra-light: #f2f2f2;
+  --container-radius: 8px;
+  --button-radius: 9999px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+@theme {
+  --font-sans: var(--font-vazir), ui-sans-system, system-ui, sans-serif;
+  --color-ink: #2e2e2e;
+  --color-ink-2: #143a3b;
+  --color-brand: #2e2e2e;
+  --color-brand-dark: #2e2e2e;
+  --color-brand-soft: #e6f3f0;
+  --color-accent: #f2b33d;
+  --color-paper: #f7f7f4;
+  --color-danger: #e03131;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: #2e2e2e;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+input[type="range"] {
+  accent-color: #ff6458;
+}
+
+/* Article.com sort radios: 16px ring, coral dot when selected */
+.article-radio {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+  border: 1px solid #a7a7a7;
+  border-radius: 50%;
+  background: #fff;
+  position: relative;
+  margin: 0;
+}
+.article-radio:checked {
+  border-color: #ff6458;
+}
+.article-radio:checked::after {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  border-radius: 50%;
+  background: #ff6458;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-fade-up {
+  animation: fade-up 0.45s ease both;
+}
+
+@keyframes slide-in {
+  from {
+    opacity: 0;
+    transform: translateX(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.animate-slide-in {
+  animation: slide-in 0.3s ease both;
+}
+
+@keyframes tick {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+}
+.animate-tick {
+  animation: tick 1s ease-in-out infinite;
+}
+
+
+/* Article headings use their bold font face: match that visual weight with Vazirmatn Bold */
+@layer base {
+  h1, h2, h3 {
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1.3;
+  }
 }
