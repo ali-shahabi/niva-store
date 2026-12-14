@@ -12,6 +12,8 @@ catalog imagery. The following replacements come from free-license sources:
 | `stock-lighting-led-under-shelf.jpg` | lighting-led-under-shelf | https://www.pexels.com/photo/11701120/ | Pexels License | Pexels contributor |
 | `stock-gaming-headphone-stand.jpg` | gaming-headphone-stand | https://www.pexels.com/photo/15372898/ | Pexels License | Pexels contributor |
 | `stock-gaming-wall-shelf.jpg` | gaming-wall-shelf | https://www.pexels.com/photo/4913367/ | Pexels License | Pexels contributor |
+| `1618220179428-22790b461013.jpg` | home-bed-frame | existing local free-stock library (Unsplash) | Unsplash License | Unsplash contributor |
+| `1616588589676-62b3bd4ff6d2.jpg` | gaming-desk | existing local free-stock library (Unsplash) | Unsplash License | Unsplash contributor |
 | `stock-office-standing-desk.jpg` | office-standing-desk (not wired yet) | https://commons.wikimedia.org/wiki/File:Height_adjustable_workstation.jpg | CC BY-SA 4.0 | U3145851 |
 
 CC0 files require no attribution. If the CC BY-SA 4.0 standing-desk photo is

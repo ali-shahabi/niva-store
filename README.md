@@ -39,9 +39,9 @@ The free-shipping, 98%-satisfaction and installment claims from the first draft 
 
 All photography is local in `public/products/`; the site makes zero external requests.
 
-**7 of the 24 wrong product photos have been replaced with free-license stock images** (office bookshelf, monitor riser, lighting chandelier/sconce/LED, gaming wall shelf/headphone stand). Sources and licenses are in `IMAGE_CREDITS.md`; CC0 files need no attribution, Pexels files are free for commercial use.
+**9 of the 24 wrong product photos have been replaced with free-license/free stock images** (office bookshelf, monitor riser, lighting chandelier/sconce/LED, gaming wall shelf/headphone stand, plus free local photos for the bed frame and gaming desk). Sources and licenses are in `IMAGE_CREDITS.md`; CC0 files need no attribution, Pexels files are free for commercial use.
 
-**17 product photos still show a loose or wrong object.** Free-stock hosts (Unsplash, Pexels, Pixabay, Flickr) are DNS-sinkholed on this machine; Wikimedia Commons has no accurate modern wood-and-steel product shots for the remainder. AI generation was also blocked: Nano Banana/GPT Image are geo-blocked, and Seedream/Grok need a balance top-up. To finish: provide working image access (API key or unblocked proxy) and the prepared stock/AI batch can be run. 3D renders are intentionally not used.
+**15 product photos still show a loose or wrong object.** Free-stock hosts (Unsplash, Pexels, Pixabay, Flickr) are DNS-sinkholed on this machine and the remaining Commons/API lookups are rate-limited; no accurate free photos were found for the rest. AI generation is also blocked (geo/balance). To finish: provide working image access (API key, unblocked proxy, or the photo files) and the remaining catalog slots can be filled with stock/free photos. 3D renders are intentionally not used.
 
 ## Run
 
