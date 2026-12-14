@@ -41,7 +41,7 @@ All photography is local in `public/products/`; the site makes zero external req
 
 **7 of the 24 wrong product photos have been replaced with free-license stock images** (office bookshelf, monitor riser, lighting chandelier/sconce/LED, gaming wall shelf/headphone stand). Sources and licenses are in `IMAGE_CREDITS.md`; CC0 files need no attribution, Pexels files are free for commercial use.
 
-**17 product photos still show a loose or wrong object.** Free-stock hosts (Unsplash, Pexels, Pixabay, Flickr) are DNS-sinkholed on this machine; Wikimedia Commons has no accurate modern wood-and-steel product shots for the remainder. AI generation was also blocked: Nano Banana/GPT Image are geo-blocked, and Seedream/Grok need a balance top-up. To finish: unblock image access and re-run the prepared batch, or supply an image API key / Pexels proxy, or render the remaining simple products in Blender.
+**17 product photos still show a loose or wrong object.** Free-stock hosts (Unsplash, Pexels, Pixabay, Flickr) are DNS-sinkholed on this machine; Wikimedia Commons has no accurate modern wood-and-steel product shots for the remainder. AI generation was also blocked: Nano Banana/GPT Image are geo-blocked, and Seedream/Grok need a balance top-up. To finish: provide working image access (API key or unblocked proxy) and the prepared stock/AI batch can be run. 3D renders are intentionally not used.
 
 ## Run
 
